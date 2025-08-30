@@ -13,7 +13,7 @@ class AppConfig:
     debug: int = 1
     log_dir: str = "./logs"
     user: str = "root"
-    pwd: str = "123456789"
+    pwd: str = "7992304986"
     data_file: str = "user_data.txt"
     log_content_flag: int = 1
     proc_status_update: str = "proc_status_update"
